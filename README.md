@@ -1,2 +1,1 @@
-# locals
-Propuesta de web. FBAWEBS
+Propuesta de web.
